@@ -1,0 +1,266 @@
+<web-app>
+    <servlet>
+		<servlet-name>SignUp</servlet-name>
+		<servlet-class>SignUp</servlet-class>
+    </servlet>
+    
+	 
+	 <context-param>
+		<param-name>driverinfo</param-name>
+		<param-value>com.mysql.jdbc.Driver</param-value>
+	</context-param>
+	
+	<context-param>
+		<param-name>url</param-name>
+		<param-value>jdbc:mysql://127.0.0.1/web_project</param-value>
+	 </context-param>
+	 
+	<servlet-mapping>
+		<servlet-name>SignUp</servlet-name>
+		<url-pattern>/SignUp</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>LogIn</servlet-name>
+		<servlet-class>LogIn</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>LogIn</servlet-name>
+		<url-pattern>/LogIn</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>Search</servlet-name>
+		<servlet-class>Search</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>Search</servlet-name>
+		<url-pattern>/Search</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>AddItem</servlet-name>
+		<servlet-class>AddItem</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>AddItem</servlet-name>
+		<url-pattern>/AddItem</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>Home</servlet-name>
+		<servlet-class>Home</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>Home</servlet-name>
+		<url-pattern>/Home</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>AddCart</servlet-name>
+		<servlet-class>AddCart</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>AddCart</servlet-name>
+		<url-pattern>/AddCart</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>ViewCart</servlet-name>
+		<servlet-class>ViewCart</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>ViewCart</servlet-name>
+		<url-pattern>/ViewCart</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>LogOut</servlet-name>
+		<servlet-class>LogOut</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>LogOut</servlet-name>
+		<url-pattern>/LogOut</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>RemoveItem</servlet-name>
+		<servlet-class>RemoveItem</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>RemoveItem</servlet-name>
+		<url-pattern>/RemoveItem</url-pattern>
+	</servlet-mapping>
+	
+		<servlet>
+		<servlet-name>UpdateItem</servlet-name>
+		<servlet-class>UpdateItem</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>UpdateItem</servlet-name>
+		<url-pattern>/UpdateItem</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>ReqFwd</servlet-name>
+		<servlet-class>ReqFwd</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>ReqFwd</servlet-name>
+		<url-pattern>/ReqFwd</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>RemoveCart</servlet-name>
+		<servlet-class>RemoveCart</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>RemoveCart</servlet-name>
+		<url-pattern>/RemoveCart</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>AddWishlist</servlet-name>
+		<servlet-class>AddWishlist</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>AddWishlist</servlet-name>
+		<url-pattern>/AddWishlist</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>Wishlist</servlet-name>
+		<servlet-class>Wishlist</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>Wishlist</servlet-name>
+		<url-pattern>/Wishlist</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>RemoveWishlist</servlet-name>
+		<servlet-class>RemoveWishlist</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>RemoveWishlist</servlet-name>
+		<url-pattern>/RemoveWishlist</url-pattern>
+	</servlet-mapping>
+
+		
+	<servlet>
+		<servlet-name>CheckOut</servlet-name>
+		<servlet-class>CheckOut</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>CheckOut</servlet-name>
+		<url-pattern>/CheckOut</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>Bill</servlet-name>
+		<servlet-class>Bill</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>Bill</servlet-name>
+		<url-pattern>/Bill</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>CreateOrder</servlet-name>
+		<servlet-class>CreateOrder</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>CreateOrder</servlet-name>
+		<url-pattern>/CreateOrder</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>TrackOrder</servlet-name>
+		<servlet-class>TrackOrder</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>TrackOrder</servlet-name>
+		<url-pattern>/TrackOrder</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>ModifyOrder</servlet-name>
+		<servlet-class>ModifyOrder</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>ModifyOrder</servlet-name>
+		<url-pattern>/ModifyOrder</url-pattern>
+	</servlet-mapping>
+	
+		<servlet>
+		<servlet-name>ChangeStatus</servlet-name>
+		<servlet-class>ChangeStatus</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>ChangeStatus</servlet-name>
+		<url-pattern>/ChangeStatus</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>OrderStatus</servlet-name>
+		<servlet-class>OrderStatus</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>OrderStatus</servlet-name>
+		<url-pattern>/OrderStatus</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>AHome</servlet-name>
+		<servlet-class>AHome</servlet-class>
+    </servlet>
+    
+	 
+	<servlet-mapping>
+		<servlet-name>AHome</servlet-name>
+		<url-pattern>/AHome</url-pattern>
+	</servlet-mapping>
+	
+</web-app>
